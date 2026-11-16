@@ -19,6 +19,12 @@
   .authors h2 { font-size:.85rem; letter-spacing:.3em; color:var(--light); text-transform:uppercase; margin-bottom:14px; }
   .names { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; }
   .names span { background:var(--dark); color:#fff; padding:8px 20px; border-radius:30px; font-weight:600; }
+  .about { margin-top:44px; }
+  .about h2 { text-align:center; font-size:.85rem; letter-spacing:.3em; color:var(--light); text-transform:uppercase; margin-bottom:16px; }
+  .team { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; }
+  .member { background:#fff; border-radius:14px; padding:20px; box-shadow:0 6px 20px rgba(47,106,168,.10); border-left:4px solid var(--dark); }
+  .member h3 { color:var(--dark); font-size:1.15rem; margin-bottom:4px; }
+  .member p { font-size:.98rem; }
   footer { text-align:center; font-size:.85rem; color:#7a8fa6; padding:20px 16px 30px; }
 </style>
 </head>
@@ -32,6 +38,15 @@
   <section class="authors">
     <h2>Autori</h2>
     <div class="names"><span>Vanja</span><span>Iva</span><span>Vukašin</span><span>Mihajlo</span></div>
+  </section>
+  <section class="about">
+    <h2>O nama</h2>
+    <div class="team">
+      <div class="member"><h3>Mihajlo</h3><p>Founder vaivvumi ormarića, CEO i HR firme</p></div>
+      <div class="member"><h3>Vukašin</h3><p>Tehnolog i ekspert za inženjering</p></div>
+      <div class="member"><h3>Vanja</h3><p>Komercijalista zadužena za logistiku ormarića</p></div>
+      <div class="member"><h3>Iva</h3><p>Marketing strateškinja, zadužena za kampanje prodaje</p></div>
+    </div>
   </section>
 </main>
 <footer>© 2026 Vaivumi – Smart Wardrobe</footer>
